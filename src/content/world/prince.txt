@@ -1,0 +1,215 @@
+en: {1 The Happy} {2 Prince}
+az: {1 Xoşbəxt} {2 Şahzadə}
+tr: {1 Mutlu} {2 Prens}
+fr: {2 Le Prince} {1 heureux}
+de: {1 Der glückliche} {2 Prinz}
+es: {2 El Príncipe} {1 Feliz}
+pt: {2 O Príncipe} {1 Feliz}
+---
+en: {1 High above} {2 the city}, {3 on} {4 a tall} {5 column}, {6 stood} {7 the statue} {8 of the Happy Prince}.
+az: {2 Şəhərin} {1 üstündə}, {4 hündür bir} {5 sütunun} {3 başında} {8 Xoşbəxt Şahzadənin} {7 heykəli} {6 dururdu}.
+tr: {2 Şehrin} {1 çok yukarısında}, {4 yüksek bir} {5 sütunun} {3 üzerinde} {8 Mutlu Prens'in} {7 heykeli} {6 duruyordu}.
+fr: {1 Très haut au-dessus} {2 de la ville}, {3 sur} {4 une haute} {5 colonne}, {6 se dressait} {7 la statue} {8 du Prince heureux}.
+de: {1 Hoch über} {2 der Stadt}, {3 auf} {4 einer hohen} {5 Säule}, {6 stand} {7 die Statue} {8 des glücklichen Prinzen}.
+es: {1 Muy por encima} {2 de la ciudad}, {3 sobre} {4 una alta} {5 columna}, {6 se alzaba} {7 la estatua} {8 del Príncipe Feliz}.
+pt: {1 Bem acima} {2 da cidade}, {3 sobre} {4 uma alta} {5 coluna}, {6 erguia-se} {7 a estátua} {8 do Príncipe Feliz}.
+
+en: {1 He was covered} {2 with thin sheets} {3 of gold}, {4 his eyes} {5 were} {6 two bright} {7 sapphires}, and {8 a large} {9 red ruby} {10 glowed} {11 on his sword}.
+az: {1 O}, {2 nazik} {3 qızıl} {2 vərəqlərlə} {1 örtülmüşdü}, {4 gözləri} {6 iki parlaq} {7 sapfir} {5 idi}, {11 qılıncında} isə {8 iri} {9 qırmızı yaqut} {10 parıldayırdı}.
+tr: {2 İnce} {3 altın} {2 yapraklarla} {1 kaplıydı}, {4 gözleri} {6 iki parlak} {7 safir} {5 idi}, {11 kılıcında} ise {8 büyük} {9 kırmızı bir yakut} {10 parlıyordu}.
+fr: {1 Il était couvert} {2 de fines feuilles} {3 d'or}, {4 ses yeux} {5 étaient} {6 deux} {7 saphirs} {6 brillants}, et {8 un gros} {9 rubis rouge} {10 brillait} {11 sur son épée}.
+de: {1 Er war} {2 mit dünnen Blättern} {3 aus Gold} {1 bedeckt}, {4 seine Augen} {5 waren} {6 zwei helle} {7 Saphire}, und {8 ein großer} {9 roter Rubin} {10 leuchtete} {11 an seinem Schwert}.
+es: {1 Estaba cubierto} {2 de finas láminas} {3 de oro}, {4 sus ojos} {5 eran} {6 dos} {7 zafiros} {6 brillantes}, y {8 un gran} {9 rubí rojo} {10 resplandecía} {11 en su espada}.
+pt: {1 Ele estava coberto} {2 de finas folhas} {3 de ouro}, {4 seus olhos} {5 eram} {6 duas} {7 safiras} {6 brilhantes}, e {8 um grande} {9 rubi vermelho} {10 brilhava} {11 em sua espada}.
++
+en: {1 One night} {2 a little} {3 swallow} {4 flew} {5 over the city}.
+az: {1 Bir gecə} {2 balaca bir} {3 qaranquş} {5 şəhərin üstündən} {4 uçurdu}.
+tr: {1 Bir gece} {2 küçük bir} {3 kırlangıç} {5 şehrin üzerinden} {4 uçuyordu}.
+fr: {1 Une nuit}, {2 une petite} {3 hirondelle} {4 vola} {5 au-dessus de la ville}.
+de: {1 Eines Nachts} {4 flog} {2 eine kleine} {3 Schwalbe} {5 über die Stadt}.
+es: {1 Una noche}, {2 una pequeña} {3 golondrina} {4 voló} {5 sobre la ciudad}.
+pt: {1 Certa noite}, {2 uma pequena} {3 andorinha} {4 voou} {5 sobre a cidade}.
+
+en: {1 Its friends} {2 had gone away} {3 to Egypt} {4 weeks before}, {5 but} {6 it had stayed behind}.
+az: {1 Dostları} {4 həftələr əvvəl} {3 Misirə} {2 uçub getmişdi}, {6 o} {5 isə} {6 qalmışdı}.
+tr: {1 Arkadaşları} {4 haftalar önce} {3 Mısır'a} {2 gitmişti}, {5 ama} {6 o geride kalmıştı}.
+fr: {1 Ses amies} {2 étaient parties} {3 en Égypte} {4 des semaines plus tôt}, {5 mais} {6 elle était restée}.
+de: {1 Ihre Freunde} {2 waren} {4 Wochen zuvor} {3 nach Ägypten} {2 geflogen}, {5 aber} {6 sie war zurückgeblieben}.
+es: {1 Sus amigas} {2 se habían ido} {3 a Egipto} {4 semanas antes}, {5 pero} {6 ella se había quedado}.
+pt: {1 Suas amigas} {2 tinham partido} {3 para o Egito} {4 semanas antes}, {5 mas} {6 ela tinha ficado}.
+
+en: {1 It was about to fall asleep} {2 between} {3 the feet} {4 of the Prince} {5 when} {6 a large} {7 drop of water} {8 fell} {9 on it}.
+az: {4 Şahzadənin} {3 ayaqları} {2 arasında} {1 yuxuya getmək üzrə idi} {5 ki}, {9 üstünə} {6 iri bir} {7 su damlası} {8 düşdü}.
+tr: {4 Prens'in} {3 ayakları} {2 arasında} {1 uykuya dalmak üzereydi} {5 ki} {9 üzerine} {6 büyük bir} {7 su damlası} {8 düştü}.
+fr: {1 Elle allait s'endormir} {2 entre} {3 les pieds} {4 du Prince} {5 quand} {6 une grosse} {7 goutte d'eau} {8 tomba} {9 sur elle}.
+de: {1 Sie wollte gerade} {2 zwischen} {3 den Füßen} {4 des Prinzen} {1 einschlafen}, {5 als} {6 ein großer} {7 Wassertropfen} {9 auf sie} {8 fiel}.
+es: {1 Estaba a punto de dormirse} {2 entre} {3 los pies} {4 del Príncipe} {5 cuando} {6 una gran} {7 gota de agua} {8 cayó} {9 sobre ella}.
+pt: {1 Estava quase adormecendo} {2 entre} {3 os pés} {4 do Príncipe} {5 quando} {6 uma grande} {7 gota de água} {8 caiu} {9 sobre ela}.
+
+en: "{1 How strange}!" {2 it said}.
+az: "{1 Nə qəribədir}!" {2 o dedi}.
+tr: "{1 Ne tuhaf}!" {2 dedi}.
+fr: "{1 Comme c'est étrange} !" {2 dit-elle}.
+de: "{1 Wie seltsam}!", {2 sagte sie}.
+es: "{1 ¡Qué extraño!}", {2 dijo}.
+pt: "{1 Que estranho}!", {2 disse ela}.
+
+en: "{1 There is not} {2 a single cloud} {3 in the sky}, {4 and yet} {5 it is raining}."
+az: "{3 Göydə} {2 bir dənə də bulud} {1 yoxdur}, {4 amma} {5 yağış yağır}."
+tr: "{3 Gökyüzünde} {2 tek bir bulut} {1 yok}, {4 ama yine de} {5 yağmur yağıyor}."
+fr: "{1 Il n'y a pas} {2 un seul nuage} {3 dans le ciel}, {4 et pourtant} {5 il pleut}."
+de: "{3 Am Himmel} {1 ist} {2 keine einzige Wolke}, {4 und doch} {5 regnet es}."
+es: "{1 No hay} {2 ni una sola nube} {3 en el cielo}, {4 y sin embargo} {5 llueve}."
+pt: "{1 Não há} {2 uma única nuvem} {3 no céu}, {4 e mesmo assim} {5 está chovendo}."
++
+en: {1 Then} {2 it looked up} {3 and saw that} {4 the Prince's} {5 eyes} {6 were full} {7 of tears}.
+az: {1 Sonra} {2 yuxarı baxdı} {3 və} {4 Şahzadənin} {5 gözlərinin} {7 yaşla} {6 dolu olduğunu} {3 gördü}.
+tr: {1 Sonra} {2 yukarı baktı} {3 ve} {4 Prens'in} {5 gözlerinin} {7 yaşlarla} {6 dolu olduğunu} {3 gördü}.
+fr: {1 Puis} {2 elle leva les yeux} {3 et vit que} {5 les yeux} {4 du Prince} {6 étaient pleins} {7 de larmes}.
+de: {1 Dann} {2 blickte sie auf} {3 und sah, dass} {5 die Augen} {4 des Prinzen} {6 voller} {7 Tränen} {6 waren}.
+es: {1 Entonces} {2 miró hacia arriba} {3 y vio que} {5 los ojos} {4 del Príncipe} {6 estaban llenos} {7 de lágrimas}.
+pt: {1 Então} {2 olhou para cima} {3 e viu que} {5 os olhos} {4 do Príncipe} {6 estavam cheios} {7 de lágrimas}.
+---
+en: "{1 When} {2 I was alive}," {3 said} {4 the statue}, "{5 I lived} {6 in a palace} {7 where sorrow} {8 was not allowed to enter}."
+az: "{2 Mən sağ} {1 olanda}," {4 heykəl} {3 dedi}, "{7 kədərin} {8 içəri buraxılmadığı} {6 bir sarayda} {5 yaşayırdım}."
+tr: "{2 Ben hayatta} {1 iken}," {3 dedi} {4 heykel}, "{7 kederin} {8 girmesine izin verilmeyen} {6 bir sarayda} {5 yaşardım}."
+fr: "{1 Quand} {2 j'étais vivant}," {3 dit} {4 la statue}, "{5 je vivais} {6 dans un palais} {7 où le chagrin} {8 n'avait pas le droit d'entrer}."
+de: "{1 Als} {2 ich lebte}", {3 sagte} {4 die Statue}, "{5 wohnte ich} {6 in einem Palast}, {7 in den der Kummer} {8 nicht hineindurfte}."
+es: "{1 Cuando} {2 estaba vivo}", {3 dijo} {4 la estatua}, "{5 vivía} {6 en un palacio} {7 donde la tristeza} {8 no podía entrar}."
+pt: "{1 Quando} {2 eu estava vivo}", {3 disse} {4 a estátua}, "{5 eu morava} {6 em um palácio} {7 onde a tristeza} {8 não podia entrar}."
+
+en: "{1 Now} {2 I can see} {3 all the misery} {4 of my city}, {5 and although} {6 my heart} {7 is made of lead}, {8 I cannot help crying}."
+az: "{1 İndi} {4 şəhərimin} {3 bütün bədbəxtliyini} {2 görürəm} {5 və} {6 ürəyim} {7 qurğuşundan} {5 olsa da}, {8 ağlamaya bilmirəm}."
+tr: "{1 Şimdi} {4 şehrimin} {3 bütün sefaletini} {2 görebiliyorum} {5 ve} {6 kalbim} {7 kurşundan} {5 olsa da} {8 ağlamadan duramıyorum}."
+fr: "{1 Maintenant}, {2 je peux voir} {3 toute la misère} {4 de ma ville}, {5 et bien que} {6 mon cœur} {7 soit en plomb}, {8 je ne peux pas m'empêcher de pleurer}."
+de: "{1 Jetzt} {2 kann ich} {3 das ganze Elend} {4 meiner Stadt} {2 sehen}, {5 und obwohl} {6 mein Herz} {7 aus Blei ist}, {8 muss ich weinen}."
+es: "{1 Ahora} {2 puedo ver} {3 toda la miseria} {4 de mi ciudad}, {5 y aunque} {6 mi corazón} {7 es de plomo}, {8 no puedo evitar llorar}."
+pt: "{1 Agora} {2 posso ver} {3 toda a miséria} {4 da minha cidade}, {5 e embora} {6 meu coração} {7 seja de chumbo}, {8 não consigo deixar de chorar}."
++
+en: {1 He asked} {2 the swallow} {3 to take} {4 the ruby} {5 to a poor woman} {6 whose child} {7 was ill}.
+az: {1 O}, {2 qaranquşdan} {4 yaqutu} {6 uşağı} {7 xəstə olan} {5 kasıb bir qadına} {3 aparmağı} {1 xahiş etdi}.
+tr: {2 Kırlangıçtan} {4 yakutu} {6 çocuğu} {7 hasta olan} {5 yoksul bir kadına} {3 götürmesini} {1 istedi}.
+fr: {1 Il demanda} {2 à l'hirondelle} {3 de porter} {4 le rubis} {5 à une pauvre femme} {6 dont l'enfant} {7 était malade}.
+de: {1 Er bat} {2 die Schwalbe}, {4 den Rubin} {5 einer armen Frau} {3 zu bringen}, {6 deren Kind} {7 krank war}.
+es: {1 Le pidió} {2 a la golondrina} {3 que llevara} {4 el rubí} {5 a una mujer pobre} {6 cuyo hijo} {7 estaba enfermo}.
+pt: {1 Ele pediu} {2 à andorinha} {3 que levasse} {4 o rubi} {5 a uma mulher pobre} {6 cujo filho} {7 estava doente}.
+
+en: {1 The next night} {2 he gave} {3 one of his eyes} {4 to a young writer} {5 who was too cold} {6 to finish} {7 his play}.
+az: {1 Növbəti gecə} {3 bir gözünü} {5 soyuqdan} {7 pyesini} {6 bitirə bilməyən} {4 gənc bir yazıçıya} {2 verdi}.
+tr: {1 Ertesi gece} {3 gözlerinden birini} {5 soğuktan} {7 oyununu} {6 bitiremeyen} {4 genç bir yazara} {2 verdi}.
+fr: {1 La nuit suivante}, {2 il donna} {3 un de ses yeux} {4 à un jeune écrivain} {5 qui avait trop froid} {6 pour finir} {7 sa pièce}.
+de: {1 In der nächsten Nacht} {2 gab er} {3 eines seiner Augen} {4 einem jungen Schriftsteller}, {5 dem zu kalt war}, {6 um} {7 sein Theaterstück} {6 zu beenden}.
+es: {1 La noche siguiente} {2 dio} {3 uno de sus ojos} {4 a un joven escritor} {5 que tenía demasiado frío} {6 para terminar} {7 su obra}.
+pt: {1 Na noite seguinte}, {2 deu} {3 um de seus olhos} {4 a um jovem escritor} {5 que sentia frio demais} {6 para terminar} {7 sua peça}.
+
+en: {1 The night after that}, {2 he gave} {3 the other one} {4 to a little girl} {5 who had lost} {6 all her matches}.
+az: {1 Ondan sonrakı gecə} isə {3 o biri gözünü} {6 bütün kibritlərini} {5 itirmiş} {4 balaca bir qıza} {2 verdi}.
+tr: {1 Ondan sonraki gece} {3 diğerini} {6 bütün kibritlerini} {5 kaybetmiş} {4 küçük bir kıza} {2 verdi}.
+fr: {1 La nuit d'après}, {2 il donna} {3 l'autre} {4 à une petite fille} {5 qui avait perdu} {6 toutes ses allumettes}.
+de: {1 In der Nacht darauf} {2 gab er} {3 das andere} {4 einem kleinen Mädchen}, {5 das} {6 alle seine Streichhölzer} {5 verloren hatte}.
+es: {1 La noche después}, {2 dio} {3 el otro} {4 a una niña pequeña} {5 que había perdido} {6 todas sus cerillas}.
+pt: {1 Na noite depois dessa}, {2 deu} {3 o outro} {4 a uma menininha} {5 que tinha perdido} {6 todos os seus fósforos}.
++
+en: "{1 You are blind} {2 now}," {3 said} {4 the swallow}, "{5 so} {6 I will stay} {7 with you} {8 always}."
+az: "{1 Sən} {2 indi} {1 korsan}," {4 qaranquş} {3 dedi}, "{5 ona görə də} {8 həmişə} {7 səninlə} {6 qalacağam}."
+tr: "{2 Artık} {1 körsün}," {3 dedi} {4 kırlangıç}, "{5 bu yüzden} {8 hep} {7 seninle} {6 kalacağım}."
+fr: "{1 Tu es aveugle} {2 maintenant}," {3 dit} {4 l'hirondelle}, "{5 alors} {6 je resterai} {8 toujours} {7 avec toi}."
+de: "{1 Du bist} {2 jetzt} {1 blind}", {3 sagte} {4 die Schwalbe}, "{5 darum} {6 werde ich} {8 immer} {7 bei dir} {6 bleiben}."
+es: "{2 Ahora} {1 estás ciego}", {3 dijo} {4 la golondrina}, "{5 así que} {6 me quedaré} {7 contigo} {8 para siempre}."
+pt: "{2 Agora} {1 você está cego}", {3 disse} {4 a andorinha}, "{5 por isso} {6 ficarei} {7 com você} {8 para sempre}."
+
+en: {1 Sheet by sheet}, {2 it carried} {3 the gold} {4 to the poor}, {5 and the faces} {6 of the children} {7 grew brighter}.
+az: {3 Qızılı} {1 vərəq-vərəq} {4 kasıblara} {2 daşıdı} {5 və} {6 uşaqların} {5 üzü} {7 güldü}.
+tr: {3 Altını} {1 yaprak yaprak} {4 yoksullara} {2 taşıdı} {5 ve} {6 çocukların} {5 yüzleri} {7 aydınlandı}.
+fr: {1 Feuille après feuille}, {2 elle porta} {3 l'or} {4 aux pauvres}, {5 et les visages} {6 des enfants} {7 s'illuminèrent}.
+de: {1 Blatt für Blatt} {2 trug sie} {3 das Gold} {4 zu den Armen}, {5 und die Gesichter} {6 der Kinder} {7 wurden heller}.
+es: {1 Lámina a lámina}, {2 llevó} {3 el oro} {4 a los pobres}, {5 y las caras} {6 de los niños} {7 se iluminaron}.
+pt: {1 Folha por folha}, {2 levou} {3 o ouro} {4 aos pobres}, {5 e os rostos} {6 das crianças} {7 se iluminaram}.
+---
+en: {1 Then} {2 the snow} {3 came}, {4 and after the snow} {5 came} {6 the frost}.
+az: {1 Sonra} {2 qar} {3 yağdı}, {4 qardan sonra isə} {6 şaxta} {5 düşdü}.
+tr: {1 Sonra} {2 kar} {3 yağdı}, {4 kardan sonra da} {6 don} {5 geldi}.
+fr: {1 Puis} {2 la neige} {3 arriva}, {4 et après la neige} {5 vint} {6 le gel}.
+de: {1 Dann} {3 kam} {2 der Schnee}, {4 und nach dem Schnee} {5 kam} {6 der Frost}.
+es: {1 Entonces} {3 llegó} {2 la nieve}, {4 y después de la nieve} {5 llegó} {6 la helada}.
+pt: {1 Então} {3 veio} {2 a neve}, {4 e depois da neve} {5 veio} {6 a geada}.
+
+en: {1 The swallow} {2 grew} {3 colder and colder}, {4 but} {5 it loved} {6 the Prince} {7 too much} {8 to leave him}.
+az: {1 Qaranquş} {3 getdikcə} {2 üşüyürdü}, {4 amma} {6 Şahzadəni} {7 o qədər çox} {5 sevirdi} ki, {8 onu tərk edə bilmirdi}.
+tr: {1 Kırlangıç} {3 gittikçe daha çok} {2 üşüyordu}, {4 ama} {6 Prens'i} {8 onu bırakamayacak} {7 kadar çok} {5 seviyordu}.
+fr: {1 L'hirondelle} {2 avait} {3 de plus en plus froid}, {4 mais} {5 elle aimait} {7 trop} {6 le Prince} {8 pour le quitter}.
+de: {1 Der Schwalbe} {2 wurde} {3 immer kälter}, {4 aber} {5 sie liebte} {6 den Prinzen} {7 zu sehr}, {8 um ihn zu verlassen}.
+es: {1 La golondrina} {2 tenía} {3 cada vez más frío}, {4 pero} {5 amaba} {7 demasiado} {6 al Príncipe} {8 para abandonarlo}.
+pt: {1 A andorinha} {2 sentia} {3 cada vez mais frio}, {4 mas} {5 amava} {7 demais} {6 o Príncipe} {8 para deixá-lo}.
+
+en: {1 At last} {2 it kissed him} {3 and fell down} {4 dead} {5 at his feet}.
+az: {1 Axırda} {2 onu öpdü} {3 və} {5 ayaqlarının altına} {4 cansız} {3 düşdü}.
+tr: {1 Sonunda} {2 onu öptü} {3 ve} {5 ayaklarının dibine} {4 cansız} {3 düştü}.
+fr: {1 Enfin}, {2 elle l'embrassa} {3 et tomba} {4 morte} {5 à ses pieds}.
+de: {1 Zuletzt} {2 küsste sie ihn} {3 und fiel} {4 tot} {5 zu seinen Füßen} {3 nieder}.
+es: {1 Al final}, {2 lo besó} {3 y cayó} {4 muerta} {5 a sus pies}.
+pt: {1 Por fim}, {2 beijou-o} {3 e caiu} {4 morta} {5 a seus pés}.
+
+en: {1 At that moment} {2 a strange} {3 crack} {4 sounded} {5 inside the statue}.
+az: {1 Elə o an} {5 heykəlin içindən} {2 qəribə bir} {3 çatlama səsi} {4 gəldi}.
+tr: {1 Tam o anda} {5 heykelin içinden} {2 tuhaf bir} {3 çatlama sesi} {4 geldi}.
+fr: {1 À cet instant}, {2 un étrange} {3 craquement} {4 retentit} {5 dans la statue}.
+de: {1 In diesem Augenblick} {4 ertönte} {5 in der Statue} {2 ein seltsames} {3 Knacken}.
+es: {1 En ese momento}, {2 un extraño} {3 crujido} {4 sonó} {5 dentro de la estatua}.
+pt: {1 Naquele momento}, {2 um estranho} {3 estalo} {4 soou} {5 dentro da estátua}.
+
+en: {1 The lead} {2 heart} {3 had broken} {4 in two}.
+az: {1 Qurğuşun} {2 ürək} {4 iki yerə} {3 bölünmüşdü}.
+tr: {1 Kurşun} {2 kalp} {4 ikiye} {3 ayrılmıştı}.
+fr: {2 Le cœur} {1 de plomb} {3 s'était brisé} {4 en deux}.
+de: {2 Das Herz} {1 aus Blei} {3 war} {4 in zwei Teile} {3 zerbrochen}.
+es: {2 El corazón} {1 de plomo} {3 se había partido} {4 en dos}.
+pt: {2 O coração} {1 de chumbo} {3 tinha se partido} {4 em dois}.
++
+en: "{1 How shabby} {2 he looks}!" {3 said} {4 the Mayor} {5 the next morning}.
+az: "{2 O} {1 nə köhnə} {2 görünür}!" {5 səhəri gün} {4 şəhər başçısı} {3 dedi}.
+tr: "{1 Ne kadar eski püskü} {2 görünüyor}!" {3 dedi} {4 belediye başkanı} {5 ertesi sabah}.
+fr: "{1 Comme} {2 il a l'air} {1 misérable} !" {3 dit} {4 le maire} {5 le lendemain matin}.
+de: "{1 Wie schäbig} {2 er aussieht}!", {3 sagte} {4 der Bürgermeister} {5 am nächsten Morgen}.
+es: "{1 ¡Qué desastrado} {2 se ve!}", {3 dijo} {4 el alcalde} {5 a la mañana siguiente}.
+pt: "{1 Como} {2 ele parece} {1 maltratado}!", {3 disse} {4 o prefeito} {5 na manhã seguinte}.
+
+en: "{1 As} {2 he is no longer} {3 beautiful}, {4 he is no longer} {5 useful}."
+az: "{2 Artıq} {3 gözəl} {2 olmadığı} {1 üçün} {5 faydalı da} {4 deyil}."
+tr: "{2 Artık} {3 güzel} {1 olmadığına göre} {4 artık} {5 yararlı da} {4 değil}."
+fr: "{1 Comme} {2 il n'est plus} {3 beau}, {4 il n'est plus} {5 utile}."
+de: "{1 Da} {2 er nicht mehr} {3 schön} {2 ist}, {4 ist er nicht mehr} {5 nützlich}."
+es: "{1 Como} {2 ya no es} {3 hermoso}, {4 ya no es} {5 útil}."
+pt: "{1 Como} {2 já não é} {3 bonito}, {4 já não é} {5 útil}."
+
+en: {1 So} {2 they pulled down} {3 the statue} {4 and melted it} {5 in a furnace}, {6 but} {7 the broken heart} {8 would not melt}.
+az: {1 Beləcə} {3 heykəli} {2 endirdilər} {4 və} {5 sobada} {4 əritdilər}, {6 amma} {7 sınıq ürək} {8 ərimədi}.
+tr: {1 Böylece} {3 heykeli} {2 indirdiler} {4 ve} {5 bir fırında} {4 erittiler}, {6 ama} {7 kırık kalp} {8 erimedi}.
+fr: {1 Alors} {2 ils descendirent} {3 la statue} {4 et la firent fondre} {5 dans un four}, {6 mais} {7 le cœur brisé} {8 refusa de fondre}.
+de: {1 Also} {2 rissen sie} {3 die Statue} {2 herunter} {4 und schmolzen sie} {5 in einem Ofen}, {6 aber} {7 das gebrochene Herz} {8 wollte nicht schmelzen}.
+es: {1 Así que} {2 derribaron} {3 la estatua} {4 y la fundieron} {5 en un horno}, {6 pero} {7 el corazón roto} {8 no se fundió}.
+pt: {1 Então} {2 derrubaram} {3 a estátua} {4 e a derreteram} {5 em um forno}, {6 mas} {7 o coração partido} {8 não derreteu}.
+
+en: {1 They threw it} {2 on a rubbish heap} {5 where} {4 the dead swallow} {5 was also lying}.
+az: {1 Onu} {4 ölü qaranquşun} {5 da uzandığı} {2 zibil yığınının üstünə} {1 atdılar}.
+tr: {1 Onu}, {4 ölü kırlangıcın} {5 da yattığı} {2 çöp yığınının üzerine} {1 attılar}.
+fr: {1 Ils le jetèrent} {2 sur un tas d'ordures} {5 où gisait aussi} {4 l'hirondelle morte}.
+de: {1 Sie warfen es} {2 auf einen Müllhaufen}, {5 wo auch} {4 die tote Schwalbe} {5 lag}.
+es: {1 Lo tiraron} {2 a un montón de basura} {5 donde también yacía} {4 la golondrina muerta}.
+pt: {1 Jogaram-no} {2 em um monte de lixo} {5 onde também estava} {4 a andorinha morta}.
++
+en: "{1 Bring me} {2 the two} {3 most precious} {4 things} {5 in the city}," {6 said God} {7 to one of His angels}.
+az: "{1 Mənə} {5 şəhərdəki} {2 iki} {3 ən qiymətli} {4 şeyi} {1 gətir}," {6 Tanrı} {7 mələklərindən birinə} {6 dedi}.
+tr: "{1 Bana} {5 şehirdeki} {3 en değerli} {2 iki} {4 şeyi} {1 getir}," {6 dedi Tanrı} {7 meleklerinden birine}.
+fr: "{1 Apporte-moi} {2 les deux} {4 choses} {3 les plus précieuses} {5 de la ville}," {6 dit Dieu} {7 à l'un de ses anges}.
+de: "{1 Bring mir} {2 die zwei} {3 kostbarsten} {4 Dinge} {5 in der Stadt}", {6 sagte Gott} {7 zu einem seiner Engel}.
+es: "{1 Tráeme} {2 las dos} {4 cosas} {3 más valiosas} {5 de la ciudad}", {6 dijo Dios} {7 a uno de sus ángeles}.
+pt: "{1 Traga-me} {2 as duas} {4 coisas} {3 mais preciosas} {5 da cidade}", {6 disse Deus} {7 a um de seus anjos}.
+
+en: {1 And the angel} {2 brought Him} {3 the lead heart} {4 and the dead bird}.
+az: {1 Mələk} {2 Ona} {3 qurğuşun ürəyi} {4 və ölü quşu} {2 gətirdi}.
+tr: {1 Melek de} {2 Ona} {3 kurşun kalbi} {4 ve ölü kuşu} {2 getirdi}.
+fr: {1 Et l'ange} {2 lui apporta} {3 le cœur de plomb} {4 et l'oiseau mort}.
+de: {1 Und der Engel} {2 brachte Ihm} {3 das Herz aus Blei} {4 und den toten Vogel}.
+es: {1 Y el ángel} {2 le llevó} {3 el corazón de plomo} {4 y el pájaro muerto}.
+pt: {1 E o anjo} {2 levou-Lhe} {3 o coração de chumbo} {4 e o pássaro morto}.

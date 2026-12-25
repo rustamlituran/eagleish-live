@@ -1,0 +1,13 @@
+How can an adult remember something after seeing it only once? | Yetkin insan bir şeyi cəmi bir dəfə gördükdən sonra necə yadda saxlaya bilir?
+For decades, the prevailing theory held that connections between brain cells grow stronger only through repetition, when two cells fire almost simultaneously about a hundred times. | Onilliklər boyu hakim nəzəriyyə belə idi ki, beyin hüceyrələri arasındakı əlaqələr yalnız təkrarla, iki hüceyrə təxminən yüz dəfə, demək olar ki, eyni anda siqnal verəndə güclənir.
+Yet much of our learning is far quicker than that. | Halbuki öyrənməyimizin çoxu bundan qat-qat sürətlidir.
+
+A study published in Nature on 23 December 2026 may help to resolve this puzzle. | 23 dekabr 2026-cı ildə "Nature" jurnalında dərc olunmuş araşdırma bu müəmmanı həll etməyə kömək edə bilər.
+While mice were watching short film clips, researchers at MIT recorded the electrical activity of single cells in the neocortex, the outermost layer of the brain. | Siçanlar qısa film parçalarına baxarkən MIT tədqiqatçıları neokorteksdə, yəni beynin ən üst qatında ayrı-ayrı hüceyrələrin elektrik fəallığını qeydə alıblar.
+They observed long-lasting signals, known as plateaus, and whenever one occurred, the connections that happened to be active were strengthened at once. | Onlar "plato" adlanan uzunmüddətli siqnallar müşahidə ediblər və hər dəfə belə siqnal yarananda həmin an fəal olan əlaqələr dərhal güclənib.
+
+Such signals had previously been found only in the hippocampus, a region associated with memory and maps of space. | Belə siqnallar əvvəllər yalnız hipokampda, yaddaş və məkan xəritələri ilə bağlı nahiyədə tapılmışdı.
+Moreover, when the researchers blocked them, the mice were no longer able to learn which film was linked to a reward. | Üstəlik, tədqiqatçılar onları bloklayanda siçanlar hansı filmin mükafatla bağlı olduğunu daha öyrənə bilməyib.
+
+The findings should be treated with caution, for the human brain is considerably more complex than that of a mouse. | Nəticələrə ehtiyatla yanaşmaq lazımdır, çünki insan beyni siçan beynindən xeyli mürəkkəbdir.
+Nevertheless, they suggest that the adult brain is more flexible than was once assumed, which is encouraging news for anyone learning a language. | Buna baxmayaraq, onlar göstərir ki, yetkin beyin bir vaxtlar güman edildiyindən daha çevikdir və bu, dil öyrənən hər kəs üçün ürəkaçan xəbərdir.

@@ -1,0 +1,247 @@
+# cafe | A1 | talk | A Table for Two | İki nəfərlik masa | us | Anna və Mark kafedə nahar sifariş edir.
+M: Hello! Welcome to our cafe. | Salam! Kafemizə xoş gəlmisiniz.
+F: Hello! A table for two, please. | Salam! İki nəfərlik masa, zəhmət olmasa.
+M: Of course. This table is near the window. | Əlbəttə. Bu masa pəncərənin yanındadır.
+F: It is beautiful. Thank you! | Çox gözəldir. Sağ olun!
+M: Here is the menu. Do you want something to drink? | Buyurun, menyu. İçməyə bir şey istəyirsiniz?
+F: Yes. I want a cup of tea with milk. | Hə. Bir fincan südlü çay istəyirəm.
+M: And for your friend? | Bəs dostunuz üçün?
+F: He is late. He is always late! | O gecikir. O həmişə gecikir!
+M: No problem. Are you hungry? | Problem deyil. Acsınız?
+F: Yes, I am very hungry. What is good here? | Hə, çox acam. Burada nə yaxşıdır?
+M: The soup is very good. It is tomato soup with bread. | Şorba çox yaxşıdır. Çörəklə pomidor şorbasıdır.
+F: Is it hot? | İstidir?
+M: Yes, it is hot and fresh. My mother makes it every morning. | Hə, isti və təzədir. Onu hər səhər anam bişirir.
+F: Your mother? Then I want two bowls! | Ananız? Onda iki kasa istəyirəm!
+M: Two bowls? One for you and one for your friend? | İki kasa? Biri sizə, biri dostunuza?
+F: No. Two bowls for me. My friend is late! | Yox. İkisi də mənə. Dostum gecikir!
+M: Good idea. And a cake? | Yaxşı fikirdir. Bəs tort?
+F: How much is the chocolate cake? | Şokoladlı tort neçəyədir?
+M: It is four dollars. | Dörd dollardır.
+F: Good. One cake, please. Oh, look! Here is my friend. | Yaxşı. Bir tort, zəhmət olmasa. Aa, baxın! Dostum gəldi.
+M: Hello! Your friend has two soups and a cake. | Salam! Dostunuzun iki şorbası və bir tortu var.
+F: And you have a glass of water. Good morning, Mark! | Sənin isə bir stəkan suyun var. Sabahın xeyir, Mark!
+? What does the woman drink? | *Tea with milk | Coffee | A glass of water
+? Who makes the soup? | *The man’s mother | Mark | The woman
+? How much is the cake? | *Four dollars | Two dollars | Five dollars
+
+# cats | A1 | facts | Why Do Cats Sleep So Much? | Pişiklər niyə bu qədər yatır? | gb | Pişiklərin gecəsi və gündüzü haqqında.
+F: Good morning, George. Where is your cat? | Sabahın xeyir, Corc. Pişiyin haradadır?
+M: She is on my bed. She is asleep. | Çarpayımdadır. Yatıb.
+F: But it is twelve o’clock! | Axı saat on ikidir!
+M: I know. My cat sleeps all day. | Bilirəm. Pişiyim bütün günü yatır.
+F: That is normal. Many cats sleep for twelve hours or more every day. | Bu normaldır. Çox pişik hər gün on iki saat və daha çox yatır.
+M: Twelve hours? I sleep for seven hours! | On iki saat? Mən yeddi saat yatıram!
+F: You are not a cat, George. | Sən pişik deyilsən, Corc.
+M: So why do cats sleep so much? | Bəs pişiklər niyə bu qədər yatır?
+F: Because a cat is a hunter. A hunter runs very fast, but only for a short time. | Çünki pişik ovçudur. Ovçu çox sürətli qaçır, amma az müddət.
+M: And then it is tired. | Sonra da yorulur.
+F: Yes. So the cat sleeps and is strong again. | Hə. Ona görə pişik yatır və yenidən güclü olur.
+M: But my cat does not hunt. She eats from a bowl! | Amma mənim pişiyim ovlamır. O, qabdan yeyir!
+F: She is still a hunter. Look at her in the evening. | O, yenə də ovçudur. Axşam ona bax.
+M: Oh, yes! In the evening she runs in the house. She jumps on my books. | Aa, hə! Axşam evdə qaçır. Kitablarımın üstünə tullanır.
+F: Cats like the morning and the evening. The light is low, and they see very well. | Pişiklər səhəri və axşamı sevir. İşıq az olur, onlar isə çox yaxşı görür.
+M: Now I understand. At five o’clock in the morning she sits on my head. | İndi başa düşürəm. Səhər saat beşdə başımın üstündə oturur.
+F: She says, good morning, George! | O deyir: sabahın xeyir, Corc!
+M: No. She says, where is my fish? | Yox. O deyir: balığım haradadır?
+? How long do many cats sleep every day? | *Twelve hours or more | Seven hours | Five hours
+? Why do cats need so much sleep? | *Because they are hunters | Because they are old | Because they eat fish
+? What does the cat do at five in the morning? | *She sits on George’s head | She sleeps on the books | She runs in the garden
+
+# suitcase | A2 | talk | The Wrong Suitcase | Səhv çamadan | gb | Hava limanında iki eyni çamadan və bir sürpriz.
+F: Excuse me! Excuse me, sir! | Bağışlayın! Bağışlayın, cənab!
+M: Yes? Can I help you? | Bəli? Kömək edə bilərəm?
+F: I think you have my suitcase. | Məncə, siz mənim çamadanımı götürmüsünüz.
+M: No, this is mine. It is black and it has a red ribbon. | Yox, bu mənimdir. Qaradır və üstündə qırmızı lent var.
+F: My suitcase is black and has a red ribbon too! | Mənim çamadanım da qaradır və üstündə qırmızı lent var!
+M: Really? That is funny. My wife put the ribbon on it yesterday. | Doğrudan? Qəribədir. Lenti dünən arvadım bağladı.
+F: Can we open it, please? My taxi is waiting outside. | Aça bilərik, zəhmət olmasa? Taksim bayırda gözləyir.
+M: All right. If this is my suitcase, there are three shirts and a book inside. | Yaxşı. Əgər bu mənim çamadanımdırsa, içində üç köynək və bir kitab var.
+F: And if it is mine, there is a cake. | Əgər mənimdirsə, içində tort var.
+M: A cake? In a suitcase? | Tort? Çamadanda?
+F: It is my grandmother’s birthday. I made it last night. | Nənəmin ad günüdür. Onu dünən gecə bişirdim.
+M: Let’s see. Oh dear. | Baxaq. Vay.
+F: What is it? | Nə olub?
+M: I do not see any shirts. But I see a lot of chocolate. | Heç bir köynək görmürəm. Amma çoxlu şokolad görürəm.
+F: My cake! It is broken! | Tortum! Dağılıb!
+M: I am so sorry. I carried it very quickly. I ran down the stairs with it. | Çox üzr istəyirəm. Onu çox sürətlə apardım. Onunla pilləkənlərlə aşağı qaçdım.
+F: You ran? With my grandmother’s cake? | Qaçdınız? Nənəmin tortu ilə?
+M: I was late. Listen, there is a very good bakery near the station. Let me buy you a new one. | Gecikirdim. Bilirsiniz, stansiyanın yanında çox yaxşı şirniyyat dükkanı var. İcazə verin, sizə təzəsini alım.
+F: That is very kind. But where is your suitcase? | Çox mehribansınız. Bəs sizin çamadanınız haradadır?
+M: Oh no! Somebody else has my three shirts! | Vay! Üç köynəyim başqasındadır!
+? What colour is the ribbon? | *Red | Black | Brown
+? What is in the woman’s suitcase? | *A cake | Three shirts | A book
+? Why was the cake broken? | *The man ran with the suitcase | The taxi was too fast | It was an old cake
+
+# coffee | A2 | facts | The Dancing Goats | Rəqs edən keçilər | us | Qəhvənin necə tapıldığı haqqında köhnə bir əfsanə.
+M: What is that wonderful smell? | Bu gözəl qoxu nədir?
+F: It is my coffee. Do you know who found the first coffee? | Qəhvəmdir. İlk qəhvəni kimin tapdığını bilirsən?
+M: A cook? | Aşpaz?
+F: No. There is an old story from Ethiopia, and the heroes are goats. | Yox. Efiopiyadan köhnə bir hekayə var, qəhrəmanları da keçilərdir.
+M: Goats! Tell me more. | Keçilər! Danış görək.
+F: A long time ago there was a young man with many goats. His name was Kaldi. | Çoxdan, çoxlu keçisi olan cavan bir oğlan var idi. Adı Kaldi idi.
+F: One day his goats did not come home. He looked for them everywhere. | Bir gün keçiləri evə gəlmədi. Onları hər yerdə axtardı.
+M: Did he find them? | Tapdı?
+F: Yes, and they were dancing! | Hə, özü də rəqs edirdilər!
+M: Dancing? Goats? | Rəqs? Keçilər?
+F: They were jumping around a small green tree. The tree had red fruit, and the goats were eating it. | Kiçik yaşıl bir ağacın ətrafında tullanırdılar. Ağacın qırmızı meyvəsi var idi, keçilər də onu yeyirdi.
+M: So he tried the fruit too. | Onda o da meyvəni dadıb.
+F: He did. Soon he felt happy and strong, and he danced with his goats. | Dadıb. Tezliklə özünü xoşbəxt və güclü hiss edib, keçiləri ilə rəqs edib.
+M: Is the story true? | Hekayə doğrudur?
+F: Nobody knows. People wrote it down many hundreds of years later. | Heç kim bilmir. İnsanlar onu yüz illər sonra yazıblar.
+F: But coffee trees really do come from that part of Africa. | Amma qəhvə ağacları doğrudan da Afrikanın o hissəsindəndir.
+M: And then people took coffee to other countries. | Sonra da insanlar qəhvəni başqa ölkələrə aparıblar.
+F: Yes. First to Yemen, and later to Turkey and Europe. | Hə. Əvvəlcə Yəmənə, sonra Türkiyəyə və Avropaya.
+M: I did not sleep well last night. I think I need some coffee. | Dünən gecə yaxşı yatmamışam. Məncə, mənə qəhvə lazımdır.
+F: Here you are. But please do not dance on my table. | Buyur. Amma xahiş edirəm, masamın üstündə rəqs etmə.
+? What were the goats doing? | *Jumping around a tree | Sleeping under a tree | Walking home
+? What colour was the fruit? | *Red | Green | Yellow
+? Is the story true? | *Nobody knows | Yes, it is | No, a cook found coffee
+
+# names | B1 | facts | What Was Her Name Again? | Adı nə idi? | us | Üzləri xatırlayırıq, adları isə yox. Niyə?
+F: Michael, who was that woman you were talking to? | Maykl, danışdığın o qadın kim idi?
+M: I have no idea. I have met her five times, and I still can’t remember her name. | Heç bilmirəm. Onunla beş dəfə görüşmüşəm, hələ də adını xatırlaya bilmirəm.
+F: But you remember her face. | Amma üzünü xatırlayırsan.
+M: Perfectly. I even remember that she has two dogs and works in a hospital. | Əla xatırlayıram. Hətta iki iti olduğu və xəstəxanada işlədiyi də yadımdadır.
+F: You are not alone. Scientists have studied this problem, and they have a good example. | Tək deyilsən. Alimlər bu problemi öyrəniblər və yaxşı bir nümunələri var.
+F: Imagine that I show you a photo of a man and say that he is a baker. | Təsəvvür et ki, sənə bir kişinin şəklini göstərib çörəkçi olduğunu deyirəm.
+M: A man who makes bread. Fine. | Çörək bişirən adam. Yaxşı.
+F: Now I show the same photo to another person, and I say that his name is Baker. | İndi eyni şəkli başqa birinə göstərib deyirəm ki, onun adı Beykerdir.
+M: It’s the same word! | Axı eyni sözdür!
+F: Exactly. But later, more people remember the job than the name. | Elədir. Amma sonra adı yox, peşəni xatırlayanlar daha çox olur.
+M: Why? | Niyə?
+F: Because when you hear the word baker, you see a white hat, you smell fresh bread, you think of a warm shop. | Çünki “çörəkçi” sözünü eşidəndə ağ papaq görürsən, təzə çörək iyi duyursan, isti bir dükkan düşünürsən.
+F: Your brain has many ways to find that word again. | Beynin o sözü yenidən tapmaq üçün çox yolu olur.
+M: But a name is just a sound. | Ad isə sadəcə səsdir.
+F: Right. So you have to give the name a picture. | Düzdür. Ona görə ada bir şəkil verməlisən.
+M: Let me try. If I meet a woman called Rose, I imagine her with a big red flower on her head. | Qoy yoxlayım. Rouz adlı qadınla tanış olsam, onu başında böyük qırmızı güllə təsəvvür edirəm.
+F: The stranger the picture, the better it works. And there is another trick. Say the name aloud when you first hear it. | Şəkil nə qədər qəribədirsə, o qədər yaxşı işləyir. Başqa bir üsul da var. Adı ilk dəfə eşidəndə ucadan de.
+M: Nice to meet you, Rose. How long have you worked here, Rose? | Tanış olmağa şadam, Rouz. Çoxdan burada işləyirsən, Rouz?
+F: Not too often, or she will think you are strange. | Çox da tez-tez yox, yoxsa səni qəribə sayar.
+M: Wait, she is coming back! Quick, what is her name? | Dayan, o qayıdır! Tez ol, adı nədir?
+F: I don’t know. I was going to ask you! | Bilmirəm. Səndən soruşacaqdım!
+? What does Michael remember about the woman? | *She works in a hospital | Her name is Rose | She has a bakery
+? What did people remember better? | *The job | The name | The photo
+? What should you do when you hear a new name? | *Say it aloud | Write it on your hand | Ask for a photo
+
+# interview | B1 | talk | The Job Interview | İş müsahibəsi | gb | Müsahibədə verilən ən çətin üç sual və yaxşı cavablar.
+M: Good morning. You must be Emma. Please take a seat. | Sabahınız xeyir. Siz yəqin Emmasınız. Buyurun, əyləşin.
+F: Thank you. It’s nice to meet you. | Sağ olun. Tanış olmağa şadam.
+M: Did you find the office easily? | Ofisi asan tapdınız?
+F: Yes, although I walked past the door twice. | Hə, amma qapının yanından iki dəfə keçmişəm.
+M: Everybody does that. So, tell me a little about yourself. | Hamı elə edir. Yaxşı, özünüz haqqında bir az danışın.
+F: I have worked in a small hotel for three years. I answer the phone, welcome the guests and solve their problems. | Üç ildir kiçik bir oteldə işləyirəm. Telefona cavab verirəm, qonaqları qarşılayıram və problemlərini həll edirəm.
+M: What kind of problems? | Nə cür problemlər?
+F: Last month a guest lost his passport two hours before his flight. | Keçən ay bir qonaq uçuşundan iki saat əvvəl pasportunu itirdi.
+M: That sounds serious. What did you do? | Ciddi məsələdir. Nə etdiniz?
+F: I asked him to tell me everything he had done that morning. | Ondan xahiş etdim ki, o səhər etdiyi hər şeyi mənə danışsın.
+F: He had eaten breakfast with a newspaper, so I looked inside the newspaper, and there it was. | Səhər yeməyini qəzetlə yemişdi, ona görə qəzetin içinə baxdım, pasport da orada idi.
+M: Very good. You stayed calm. Now a difficult question. What is your weakness? | Çox yaxşı. Sakit qalmısınız. İndi çətin sual. Zəif cəhətiniz nədir?
+F: I used to say yes to everyone, and then I had too much work. | Əvvəllər hamıya “hə” deyirdim, sonra da işim həddindən çox olurdu.
+F: Now I write a list every morning, and I tell people honestly when I need more time. | İndi hər səhər siyahı yazıram və vaxt lazım olanda bunu insanlara düzünü deyirəm.
+M: That’s an honest answer. Do you have any questions for me? | Səmimi cavabdır. Mənə sualınız var?
+F: Yes. What do you like most about working here? | Hə. Burada işləməyin ən çox nəyini xoşlayırsınız?
+M: Nobody has ever asked me that! I think it’s the people. And the coffee, of course. | Bunu məndən heç kim soruşmayıb! Məncə, insanları. Qəhvəni də, əlbəttə.
+F: Then I have only one more question. When can I start? | Onda bircə sualım qalır. Nə vaxt başlaya bilərəm?
+M: I like that. We’ll call you on Friday. | Xoşuma gəldi. Cümə günü sizə zəng edəcəyik.
+? Where does Emma work now? | *In a small hotel | In an airport | In a newspaper office
+? Where was the lost passport? | *Inside a newspaper | In a taxi | Under the bed
+? How has Emma solved her weakness? | *She writes a list and is honest | She says yes to everyone | She works at night
+
+# earworm | B2 | facts | The Song That Won’t Leave | Başdan çıxmayan mahnı | us | Mahnılar niyə ağlımıza ilişir və onlardan necə qurtulmalı.
+F: You’ve been humming the same tune since breakfast. | Səhər yeməyindən bəri eyni melodiyanı zümzümə edirsən.
+M: I know, and it’s driving me mad. I don’t even like the song! | Bilirəm, özü də məni dəli edir. Heç o mahnını xoşlamıram!
+F: Congratulations. You have an earworm. | Təbrik edirəm. Sənin “qulaq qurdun” var.
+M: That sounds like something I should see a doctor about. | Elə səslənir ki, sanki həkimə getməliyəm.
+F: Don’t worry. It’s simply the name for a piece of music that keeps repeating in your head. Almost everybody gets them. | Narahat olma. Bu, sadəcə başında təkrarlanan musiqi parçasının adıdır. Demək olar hamıda olur.
+M: Why does it only ever repeat one small part? | Niyə həmişə yalnız kiçik bir hissə təkrarlanır?
+F: One idea is that the brain dislikes unfinished business. | Bir fikrə görə, beyin yarımçıq işi xoşlamır.
+F: If you only remember the chorus, your mind reaches the end, finds nothing, and goes back to the beginning. | Yalnız nəqəratı xatırlayırsansa, ağlın sona çatır, heç nə tapmır və əvvələ qayıdır.
+M: Like a dog looking for a ball that nobody has thrown. | Heç kimin atmadığı topu axtaran it kimi.
+F: That’s a lovely way to put it. And some songs are better at it than others. | Gözəl dedin. Bəzi mahnılar da bunu başqalarından yaxşı bacarır.
+F: Researchers found that they tend to be fairly fast, with a simple melody and one or two surprising jumps. | Tədqiqatçılar müəyyən ediblər ki, onlar adətən kifayət qədər sürətli olur, sadə melodiyası və bir-iki gözlənilməz sıçrayışı var.
+M: So songwriters could do this on purpose. | Deməli, bəstəkarlar bunu qəsdən edə bilər.
+F: I suspect they already do. | Məncə, onsuz da edirlər.
+M: Then please tell me how to get rid of it. | Onda de görək, bundan necə qurtulum.
+F: The first method is to listen to the whole song, right to the end, so that your brain can finally close the file. | Birinci üsul mahnını axıra qədər dinləməkdir ki, beynin nəhayət o faylı bağlaya bilsin.
+M: And the second? | Bəs ikincisi?
+F: Chew some gum. | Saqqız çeynə.
+M: You’re joking. | Zarafat edirsən.
+F: I’m not. A British study found that people who chewed gum thought about the song less often. | Yox. Britaniyada aparılan bir araşdırmada saqqız çeynəyənlər mahnı haqqında daha az düşünüblər.
+F: We seem to use the muscles of the mouth when we imagine singing, so if they’re busy, the music fades. | Görünür, oxumağı təsəvvür edəndə ağız əzələlərindən istifadə edirik, onlar məşğul olanda musiqi zəifləyir.
+M: That’s brilliant. Do you have any gum? | Əla. Saqqızın var?
+F: No, but now I have your song in my head. Thank you very much. | Yox, amma indi sənin mahnın mənim başımdadır. Çox sağ ol.
+? What is an earworm? | *Music that repeats in your head | A disease of the ear | A song you have never heard
+? Why may listening to the whole song help? | *The brain can finish it | You start to like it | It makes you tired
+? What did the British study find? | *Chewing gum helped | Singing loudly helped | Sleeping helped
+
+# sports | B2 | ielts | Joining a Sports Centre | İdman mərkəzinə yazılmaq | gb | IELTS dinləmə bölməsi üslubunda: adları, rəqəmləri və şərtləri tut.
+M: Good afternoon, Riverside Sports Centre. How can I help? | Günortanız xeyir, “Riversayd” İdman Mərkəzi. Necə kömək edə bilərəm?
+F: Hello. I’ve just moved to the area, and I’d like some information about membership. | Salam. Bu əraziyə təzəcə köçmüşəm, üzvlük haqqında məlumat almaq istərdim.
+M: Certainly. Could I take your name first? | Əlbəttə. Əvvəlcə adınızı deyə bilərsiniz?
+F: It’s Helen Marsh. That’s M, A, R, S, H. | Helen Marş. M, A, R, S, H.
+M: Thank you. We have two types of membership. The full one costs forty-two pounds a month. | Sağ olun. İki növ üzvlüyümüz var. Tam üzvlük ayda qırx iki funtdur.
+F: And what does that include? | Bura nələr daxildir?
+M: The gym, the swimming pool and all the evening classes. | İdman zalı, hovuz və bütün axşam dərsləri.
+F: I see. And the other one? | Aydındır. Bəs o biri?
+M: The daytime membership is only twenty-six pounds, but you have to leave the building before four o’clock. | Gündüz üzvlüyü cəmi iyirmi altı funtdur, amma binanı saat dörddən əvvəl tərk etməlisiniz.
+F: That wouldn’t suit me, I’m afraid. I work until five. | Təəssüf ki, bu mənə uyğun gəlməz. Saat beşə qədər işləyirəm.
+M: Then the full membership would be better. Do you have any health problems we should know about? | Onda tam üzvlük daha yaxşı olar. Bilməli olduğumuz sağlamlıq probleminiz var?
+F: I hurt my knee last winter. It’s much better now, but I can’t run long distances. | Keçən qış dizimi zədələmişəm. İndi xeyli yaxşıdır, amma uzun məsafə qaça bilmirəm.
+M: In that case I’d recommend the swimming class on Tuesdays. The teacher is excellent with injuries. | Belə olanda çərşənbə axşamı keçirilən üzgüçülük dərsini məsləhət görərdim. Müəllim zədələrlə işləməkdə əladır.
+F: That sounds perfect. What time does it start? | Çox yaxşı olar. Saat neçədə başlayır?
+M: It used to start at six, but we’ve changed it to half past six because people were arriving late from work. | Əvvəllər altıda başlayırdı, amma insanlar işdən gec gəldiyi üçün indi yeddinin yarısına keçirmişik.
+F: Half past six is fine. Do I need to bring anything? | Yeddinin yarısı yaxşıdır. Özümlə nəsə gətirməliyəm?
+M: Just a towel and a photograph for your card. You can pay when you arrive. | Sadəcə dəsmal və kartınız üçün şəkil. Gələndə ödəyə bilərsiniz.
+F: Wonderful. I’ll come in on Tuesday, then. | Əla. Onda çərşənbə axşamı gələcəm.
+M: We look forward to meeting you, Miss Marsh. | Sizinlə görüşü səbirsizliklə gözləyirik, xanım Marş.
+? How much will Helen pay each month? | *Forty-two pounds | Twenty-six pounds | Twenty-four pounds
+? What time does the class start now? | *Half past six | Six o’clock | Half past five
+? What must she bring? | *A towel and a photograph | A towel and a passport | A photograph and money
+
+# tulips | C1 | facts | The Flower That Cost a House | Ev qiymətinə gül | us | Hollandiyada lalə həyəcanı: əfsanə harada bitir, tarix harada başlayır?
+M: Suppose somebody offered you a single flower in exchange for your house. | Tutaq ki, kimsə evinin əvəzinə sənə bircə gül təklif etdi.
+F: I would check whether they were feeling all right. | Özünü yaxşı hiss edib-etmədiyini yoxlayardım.
+M: And yet, in the Netherlands in the winter of 1636, people were paying extraordinary prices for tulips. | Halbuki 1636-cı ilin qışında Niderlandda insanlar lalələrə ağlasığmaz pullar ödəyirdi.
+F: Why tulips, of all things? | Niyə məhz lalə?
+M: They were new, they were fashionable, and the most beautiful ones had petals streaked with colour, like flames. | Yeni idilər, dəbdə idilər, ən gözəllərinin ləçəklərində isə alov kimi rəngli zolaqlar var idi.
+M: What nobody realised was that those flames were caused by a virus, which also made the plants weak and therefore rare. | Heç kimin bilmədiyi bu idi ki, o alovlara virus səbəb olurdu, o həm də bitkiləri zəiflədir, deməli, nadir edirdi.
+F: So the disease made them valuable. | Deməli, onları qiymətli edən xəstəlik idi.
+M: Precisely. But here is the strange part. In winter the bulbs were in the ground, so nobody could see what they were buying. | Tam elə. Amma qəribə tərəfi budur. Qışda soğanaqlar torpaqda idi, ona görə heç kim nə aldığını görə bilmirdi.
+F: They were trading promises rather than flowers. | Gül yox, vəd alıb-satırdılar.
+M: Yes, and as long as the price kept rising, everyone felt clever. | Hə, qiymət qalxdıqca da hamı özünü ağıllı sayırdı.
+F: I think I can guess what happened next. | Məncə, sonra nə baş verdiyini təxmin edirəm.
+M: In February 1637, at an ordinary auction, the buyers simply failed to appear. Within days the market had collapsed. | 1637-ci ilin fevralında adi bir hərracda alıcılar sadəcə gəlmədi. Bir neçə günə bazar çökdü.
+F: And the whole country was ruined? | Bütün ölkə də müflis oldu?
+M: That is what we have always been told. However, the historian Anne Goldgar went through the original documents, and she found a rather different story. | Bizə həmişə belə deyiblər. Lakin tarixçi Anne Goldgar ilkin sənədləri araşdırıb və xeyli fərqli mənzərə tapıb.
+F: Which was? | Necə mənzərə?
+M: That the buyers were mostly a small group of wealthy merchants, and that hardly anyone was actually ruined. | Alıcıların əsasən kiçik bir varlı tacir dəstəsi olduğunu və demək olar heç kimin müflis olmadığını.
+F: Then where did all those dramatic tales come from? | Bəs o dramatik əhvalatlar haradan çıxıb?
+M: Largely from pamphlets written to mock the traders and to warn people against greed. | Əsasən tacirləri ələ salmaq və insanları acgözlükdən çəkindirmək üçün yazılmış kitabçalardan.
+F: So the bubble was real, but the catastrophe was exaggerated. | Deməli, köpük həqiqi olub, fəlakət isə şişirdilib.
+M: It seems so. We remember the version that teaches us a lesson. | Görünür, elədir. Biz bizə dərs verən variantı yadda saxlayırıq.
+F: Which is perhaps the most human part of the whole affair. | Bəlkə də bütün bu işin ən insani tərəfi elə budur.
+? What caused the flame patterns on the petals? | *A virus | Cold winters | Careful gardening
+? What happened in February 1637? | *The buyers did not come | The bulbs died in the ground | The king closed the market
+? What did Anne Goldgar conclude? | *Few people were really ruined | The whole country was ruined | Tulips were never sold
+
+# lights | C1 | ielts | When Cities Learned to Shine | Şəhərlər işıqlanmağı öyrənəndə | gb | IELTS mühazirəsi üslubunda: tarixləri, səbəbləri və nəticələri izlə.
+F: Good morning, everyone. Today I’d like to consider something so ordinary that we rarely notice it: the street lamp. | Hamınıza sabahınız xeyir. Bu gün elə adi bir şeydən danışmaq istəyirəm ki, onu nadir hallarda görürük: küçə fənəri.
+F: For most of human history, night meant darkness, and darkness meant staying at home. | Bəşər tarixinin çox hissəsində gecə qaranlıq, qaranlıq isə evdə qalmaq demək idi.
+F: Those who had to go out carried their own light, or paid somebody to walk ahead of them with a torch. | Bayıra çıxmalı olanlar öz işığını aparır, ya da qabaqda məşəllə getmək üçün kiməsə pul verirdi.
+F: In 1667 the authorities in Paris began to hang lanterns above the streets, chiefly in order to reduce crime. | 1667-ci ildə Paris hakimiyyəti küçələrin üstündən fənərlər asmağa başladı, əsas məqsəd cinayəti azaltmaq idi.
+F: The candles were weak, but the effect on public life was remarkable. People began to go out in the evening simply for pleasure. | Şamlar zəif idi, amma ictimai həyata təsiri diqqətəlayiq oldu. İnsanlar axşam sadəcə əylənmək üçün çıxmağa başladı.
+F: The next great step came in London in 1807, when gas lamps were demonstrated in a street called Pall Mall. | Növbəti böyük addım 1807-ci ildə Londonda atıldı: Pell-Mell adlı küçədə qaz lampaları nümayiş etdirildi.
+F: Gas was brighter and cheaper than candles, and within a few decades it had spread to cities across Europe. | Qaz şamdan parlaq və ucuz idi, bir neçə onilliyə bütün Avropa şəhərlərinə yayıldı.
+F: Shops stayed open later, theatres flourished, and factories could work through the night, which was, of course, a mixed blessing. | Mağazalar gec saatlara qədər açıq qaldı, teatrlar çiçəkləndi, fabriklər isə bütün gecəni işləyə bildi. Bunun, əlbəttə, pis tərəfi də vardı.
+F: Finally, towards the end of the nineteenth century, electric light began to replace gas. | Nəhayət, on doqquzuncu əsrin sonuna yaxın elektrik işığı qazı əvəz etməyə başladı.
+F: Now, it would be easy to describe all this as a simple story of progress. But let us look at the cost. | Bütün bunları sadə tərəqqi hekayəsi kimi təsvir etmək asan olardı. Amma gəlin bədəlinə baxaq.
+F: Firstly, artificial light affects our sleep, because the body uses darkness as a signal that it is time to rest. | Birincisi, süni işıq yuxumuza təsir edir, çünki bədən qaranlığı istirahət vaxtının siqnalı kimi qəbul edir.
+F: Secondly, it harms wildlife. Insects circle around lamps until they are exhausted, and migrating birds may lose their way. | İkincisi, vəhşi təbiətə zərər vurur. Həşəratlar taqətdən düşənə qədər lampaların başına fırlanır, köçəri quşlar isə yolunu itirə bilir.
+F: And thirdly, most people in Europe can no longer see the Milky Way from their own homes. | Üçüncüsü, Avropada insanların çoxu artıq evindən Süd Yolunu görə bilmir.
+F: The good news is that this kind of pollution, unlike most others, disappears the moment we press a switch. | Yaxşı xəbər budur ki, bu çirklənmə, başqalarının çoxundan fərqli olaraq, düyməni basan kimi yox olur.
+F: Some towns now turn off their lamps after midnight, while others use shields that direct the light downwards. | Bəzi şəhərlər indi gecəyarısından sonra lampaları söndürür, bəziləri isə işığı aşağı yönəldən qapaqlardan istifadə edir.
+F: So perhaps the real question is no longer how to light the night, but how much of the night we would like to keep. | Deməli, bəlkə də əsl sual gecəni necə işıqlandırmaq yox, gecənin nə qədərini saxlamaq istədiyimizdir.
+? Why did Paris hang lanterns in 1667? | *To reduce crime | To help factories | To attract visitors
+? What was shown in Pall Mall in 1807? | *Gas lamps | Electric lamps | Candle lanterns
+? What makes light pollution different? | *It stops as soon as lights are off | It only harms birds | It cannot be reduced
