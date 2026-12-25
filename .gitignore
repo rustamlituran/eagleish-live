@@ -8,3 +8,4 @@ voice/model
 voice/.claude
 *.part
 .env*
+.omc/
