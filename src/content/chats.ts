@@ -11,6 +11,19 @@ const no = (en: string, why: string): Reply => ({ en, az: '', why })
 const step = (en: string, az: string, ...replies: Reply[]): Step => ({ en, az, replies })
 
 export const chats: Chat[] = [
+  { storyId: 'rabbit', name: 'Piter Dovşan', bye: l('Time for my warm tea. See you soon!', 'İsti çayımın vaxtıdır. Tezliklə görüşərik!'), steps: [
+    step('Hello! I am Peter. Do you like carrots?', 'Salam! Mən Piterəm. Sən yerkökü xoşlayırsan?',
+      ok('Yes, I like carrots very much.', 'Hə, mən yerkökünü çox xoşlayıram.', 'Me too! They are sweet and bright.', 'Mən də! Onlar şirin və parlaqdır.'),
+      no('Yes, I am like carrots.', '“Xoşlayıram” deyəndə “am” işlədilmir: I like carrots.'),
+      ok('No, I prefer apples.', 'Yox, mən almaya üstünlük verirəm.', 'Apples are nice too!', 'Almalar da dadlıdır!')),
+    step('I lost my blue jacket in the garden. Should I go back?', 'Göy pencəyimi bağda itirdim. Geri qayıdım?',
+      no('No, you not go back.', 'İnkarda “should not” və ya “do not” lazımdır: No, do not go back.'),
+      ok('No, stay safely at home.', 'Yox, evdə təhlükəsiz qal.', 'You are right! The farmer is still angry.', 'Haqlısan! Fermer hələ də qəzəblidir.'),
+      ok('Ask your mother first.', 'Əvvəl anandan soruş.', 'Good idea! I will listen to her now.', 'Yaxşı fikirdir! İndi ona qulaq asacağam.')),
+    step('What do you drink when you are tired?', 'Yorğun olanda nə içirsən?',
+      ok('I drink a hot cup of tea.', 'Bir fincan isti çay içirəm.', 'Just like me! Hot tea helps me sleep.', 'Eynilə mənim kimi! İsti çay yatmağıma kömək edir.'),
+      ok('I drink cold water.', 'Soyuq su içirəm.', 'Fresh water is very good after running!', 'Qaçandan sonra təmiz su çox yaxşıdır!'),
+      no('I drinks warm milk.', '“I” əvəzliyi ilə felə “-s” əlavə olunmur: I drink warm milk.')) ] },
   { storyId: 'lion', name: 'Şir', bye: l('You are my friend now. Goodbye!', 'Sən indi mənim dostumsan. Sağ ol!'), steps: [
     step('Hello! I am the lion. Who are you?', 'Salam! Mən şirəm. Sən kimsən?',
       ok('Hello! I am a student.', 'Salam! Mən tələbəyəm.', 'A student! Good. I do not eat students.', 'Tələbə! Yaxşı. Mən tələbələri yemirəm.'),

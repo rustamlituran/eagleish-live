@@ -14,11 +14,11 @@ import { ReadTabs } from './bits'
 
 // Spine sizes in px, so the row has the uneven skyline of a real shelf.
 const SPINE: Record<string, [w: number, h: number]> = {
-  lion: [58, 246], bears: [52, 232], tortoise: [54, 262], red: [54, 248], treasure: [60, 280], prince: [52, 254], frank: [64, 288], dracula: [60, 266], tom: [66, 276], oz: [60, 258], alice: [64, 268], holmes: [70, 284], magi: [54, 240], heart: [62, 276],
+  lion: [58, 246], bears: [52, 232], tortoise: [54, 262], rabbit: [56, 242], red: [54, 248], treasure: [60, 280], prince: [52, 254], frank: [64, 288], dracula: [60, 266], tom: [66, 276], oz: [60, 258], alice: [64, 268], holmes: [70, 284], magi: [54, 240], heart: [62, 276],
 }
 const SHELVES: Level[][] = [['A1', 'A2'], ['B1', 'B2'], ['C1']]
 // The spine carries a shorter title than the cover.
-const SHORT: Record<string, string> = { lion: 'Lion and Mouse', tortoise: 'Hare and Tortoise', red: 'Red Riding Hood', prince: 'Happy Prince', tom: 'Tom Sawyer', holmes: 'Red-Headed League', magi: 'Gift of the Magi' }
+const SHORT: Record<string, string> = { lion: 'Lion and Mouse', tortoise: 'Hare and Tortoise', rabbit: 'Peter Rabbit', red: 'Red Riding Hood', prince: 'Happy Prince', tom: 'Tom Sawyer', holmes: 'Red-Headed League', magi: 'Gift of the Magi' }
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
 export function Shelf() {

@@ -1,5 +1,6 @@
 import glossaryText from './glossary.txt?raw'
 import lion from './stories/lion.txt?raw'
+import rabbit from './stories/rabbit.txt?raw'
 import bears from './stories/bears.txt?raw'
 import oz from './stories/oz.txt?raw'
 import alice from './stories/alice.txt?raw'
@@ -145,6 +146,19 @@ export const stories: Story[] = [
     writing: {
       prompt: 'Tısbağa haqqında 3 cümlə yaz: o necədir, nə edir, nə etmir?', use: ['tortoise', 'slow', 'stop'],
       sample: 'The tortoise is slow. She walks to the finish. She does not stop.',
+    },
+  }),
+  build(rabbit, {
+    id: 'rabbit', title: 'The Tale of Peter Rabbit', titleAz: 'Piter Dovşanın hekayəsi', author: 'Beatris Potter', level: 'A1',
+    note: 'Beatris Potterin 1902-ci il klassik nağılı, A1 üçün sadələşdirilib',
+    quiz: [
+      { q: 'What colour is Peter’s jacket?', options: ['Red', 'Blue', 'Green'], correct: 1 },
+      { q: 'Where does Peter lose his shoe?', options: ['In the mud', 'Under the bed', 'In the shop'], correct: 0 },
+      { q: 'What does his mother make for him at home?', options: ['Cold soup', 'A hot cup of tea', 'A cake'], correct: 1 },
+    ],
+    writing: {
+      prompt: 'Piter haqqında 3 sadə cümlə yaz: harada yaşayır, nə yedi, evdə nə etdi?', use: ['rabbit', 'garden', 'bed'],
+      sample: 'Peter is a little rabbit. He ran into the garden and ate a carrot. At home he slept in his warm bed.',
     },
   }),
   build(tom, {

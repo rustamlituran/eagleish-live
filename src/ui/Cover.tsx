@@ -21,6 +21,23 @@ const POSTER: Record<string, Poster> = {
       </>
     ),
   },
+  rabbit: {
+    bg: '#2d6a4f', ink: '#fff6df', lines: ['The Tale of', 'Peter Rabbit'], crop: '85 205 130 130',
+    art: (
+      <>
+        <ellipse cx="122" cy="182" rx="18" ry="54" transform="rotate(-12 122 182)" fill="#e8c8a0" />
+        <ellipse cx="178" cy="182" rx="18" ry="54" transform="rotate(12 178 182)" fill="#e8c8a0" />
+        <ellipse cx="122" cy="186" rx="8" ry="34" transform="rotate(-12 122 186)" fill="#f3a69b" />
+        <ellipse cx="178" cy="186" rx="8" ry="34" transform="rotate(12 178 186)" fill="#f3a69b" />
+        <circle cx="150" cy="248" r="46" fill="#e8c8a0" />
+        <path d="M96 300q54 -28 108 0l14 100H82z" fill="#2b6cb0" />
+        <circle cx="150" cy="322" r="7" fill="#f6c445" />
+        <circle cx="150" cy="352" r="7" fill="#f6c445" />
+        <path d="M210 342l56 -42l14 18l-56 42z" fill="#ef6c2f" />
+        <path d="M268 302l16 -14M274 310l18 -4" {...line('#81e6a8', 6)} />
+      </>
+    ),
+  },
   bears: {
     bg: '#00817c', ink: '#fae5bc', lines: ['The Three', 'Bears'], crop: '85 200 130 130',
     art: (

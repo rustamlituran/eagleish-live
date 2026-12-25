@@ -27,7 +27,51 @@ const scientist = <Person cut="bun" hair="#5b3420" top="#ffffff" bottom="#33475a
 const night = { sky: C.night, far: '#1d4351', near: '#16353f' }
 const dim = { wall: '#24394a', floor: '#4a3227', stripe: '#ffffff08' }
 
+const Hotspot = () => (
+  <g>
+    <circle r="34" fill="#ffc21a" opacity="0.18" />
+    <circle r="24" fill="transparent" stroke="#fff6df" strokeWidth="2.5" strokeDasharray="5 4" opacity="0.85" />
+    <circle r="5" fill="#ffc21a" stroke="#1b2620" strokeWidth="1.5" />
+  </g>
+)
+const Photo = ({ src }: { src: string }) => <image href={src} width="400" height="360" preserveAspectRatio="xMidYMid slice" />
+
 export const scenes: Record<string, SceneArt[]> = {
+  rabbit: [
+    {
+      back: <Photo src="/illustrations/rabbit-1.jpg" />,
+      things: [
+        t('tree', 88, 175, 1, <Hotspot />, 'sway'),
+        t('rabbit', 202, 225, 1, <Hotspot />, 'hop'),
+        t('jacket', 205, 275, 0.85, <Hotspot />, 'wiggle'),
+        t('basket', 325, 278, 0.9, <Hotspot />, 'hop'),
+      ],
+    },
+    {
+      back: <Photo src="/illustrations/rabbit-2.jpg" />,
+      things: [
+        t('gate', 76, 200, 1, <Hotspot />, 'wiggle'),
+        t('carrot', 198, 286, 1, <Hotspot />, 'hop'),
+        t('garden', 210, 145, 0.9, <Hotspot />, 'grow'),
+      ],
+    },
+    {
+      back: <Photo src="/illustrations/rabbit-3.jpg" />,
+      things: [
+        t('rake', 78, 195, 1, <Hotspot />, 'sway'),
+        t('rabbit', 205, 195, 1, <Hotspot />, 'hop'),
+        t('shoe', 320, 298, 0.95, <Hotspot />, 'wiggle'),
+      ],
+    },
+    {
+      back: <Photo src="/illustrations/rabbit-4.jpg" />,
+      things: [
+        t('lamp', 76, 160, 0.95, <Hotspot />, 'grow'),
+        t('bed', 206, 250, 1, <Hotspot />, 'grow'),
+        t('tea', 326, 238, 0.95, <Hotspot />, 'wiggle'),
+      ],
+    },
+  ],
   lion: [
     { back: <Out />, things: [t('sun', 66, 66, 1, <P.Sun />, 'spin'), t('tree', 286, 306, 1.7, <P.Tree />, 'sway'), t('lion', 236, 322, 1.05, <P.LyingLion />, 'grow'), t('grass', 60, 336, 1.2, <P.Grass />, 'sway'), t('mouse', 120, 322, 0.9, <P.Mouse />)] },
     { back: <Out sky="#f9d9a0" />, things: [t('tree', 60, 296, 1.3, <P.Tree />, 'sway'), t('lion', 264, 316, 1.6, <P.Lion />, 'grow'), t('foot', 158, 330, 1.1, <P.Paw />), t('mouse', 92, 336, 1.05, <P.Mouse />)] },
